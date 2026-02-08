@@ -6,7 +6,7 @@ import { Placeholder } from 'https://esm.sh/@tiptap/extension-placeholder'
 let currentEditingId = null;
 
 const clientes = [
-    { nome: "João da Silva", data_termo: "01/02/2025", cpf: "123.456.789-00", cidade: "São Paulo/SP", valor: "R$ 1.500,00" },
+    { nome: "João da Silva", data_termo: "01/02/2025", cpf: "123.456.789-00", cidade: "São Paulo/SP", valor: "R$ 1.500,00", nome_nubente_1: "Fulano de Tal", nome_nubente_2: "Fulana de tal" },
     { nome: "Maria Oliveira", cpf_cliente: "987.654.321-11", cidade: "Curitiba/PR", valor: "R$ 3.200,00" }
 ];
 
@@ -117,6 +117,8 @@ window.processarGeracao = () => {
     });
 
     editorFinal.commands.setContent(html);
+    console.log(html);
 };
+
 
 renderizarListaSidebar();
